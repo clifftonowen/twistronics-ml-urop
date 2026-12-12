@@ -1,0 +1,8 @@
+{
+  "sweep_wall_s": 1682.0845540829978,
+  "workers": 6,
+  "n_samples": 80,
+  "seed": 42,
+  "theta_min": 0.0,
+  "theta_max": 90.0
+}

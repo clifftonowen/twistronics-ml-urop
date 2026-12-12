@@ -1,0 +1,32 @@
+{
+  "both_boundaries_clean": true,
+  "theta_min": 0.0,
+  "theta_max": 90.0,
+  "note": "Both theta=0.0 deg and theta=90.0 deg converged cleanly without singularities; full domain [0.0, 90.0] deg retained.",
+  "rows": [
+    {
+      "coord_id": "BND-0",
+      "theta_deg": 0.0,
+      "d_nm": 300.0,
+      "N_m": 2,
+      "runtime_s": 3.3342466250032885,
+      "peak_ram_mb": 123.859375,
+      "max_res": 1.1446399383885364e-12,
+      "max_res_lcp": 1.4254153413162385e-12,
+      "status": "CONVERGED",
+      "error_msg": ""
+    },
+    {
+      "coord_id": "BND-90",
+      "theta_deg": 90.0,
+      "d_nm": 300.0,
+      "N_m": 2,
+      "runtime_s": 82.45466129200213,
+      "peak_ram_mb": 277.40625,
+      "max_res": 3.1952218648712005e-13,
+      "max_res_lcp": 1.8962609260597674e-13,
+      "status": "CONVERGED",
+      "error_msg": ""
+    }
+  ]
+}

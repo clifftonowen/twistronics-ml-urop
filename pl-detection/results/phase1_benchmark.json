@@ -1,0 +1,89 @@
+{
+  "n_wavelengths": 301,
+  "wavelength_range_nm": [
+    512.0,
+    643.0
+  ],
+  "a_nm": 500.0,
+  "thickness_nm": 145.0,
+  "radius_nm": 175.0,
+  "slab_material": "Si3N4",
+  "hole_material": "air",
+  "eps_resolution": 512,
+  "c4_symmetry_max_abs_diff_5_vs_85_nm2": 1.918576408854733e-12,
+  "mean_nm2_runtime_s": 85.67247043066648,
+  "rows": [
+    {
+      "coord_id": "A-1",
+      "theta_deg": 5.0,
+      "d_nm": 300.0,
+      "N_m": 1,
+      "runtime_s": 3.1816382500001055,
+      "peak_ram_mb": 121.5625,
+      "max_res": 1.745270594710746e-13,
+      "max_res_lcp": 6.861178292183467e-14,
+      "status": "CONVERGED",
+      "error_msg": ""
+    },
+    {
+      "coord_id": "A-2",
+      "theta_deg": 5.0,
+      "d_nm": 300.0,
+      "N_m": 2,
+      "runtime_s": 86.17279645899907,
+      "peak_ram_mb": 277.8125,
+      "max_res": 7.622791287076325e-13,
+      "max_res_lcp": 1.0269562977782698e-12,
+      "status": "CONVERGED",
+      "error_msg": ""
+    },
+    {
+      "coord_id": "B-1",
+      "theta_deg": 45.0,
+      "d_nm": 300.0,
+      "N_m": 1,
+      "runtime_s": 3.073329582999577,
+      "peak_ram_mb": 123.984375,
+      "max_res": 1.5798473640415978e-13,
+      "max_res_lcp": 1.0980105713542798e-13,
+      "status": "CONVERGED",
+      "error_msg": ""
+    },
+    {
+      "coord_id": "B-2",
+      "theta_deg": 45.0,
+      "d_nm": 300.0,
+      "N_m": 2,
+      "runtime_s": 86.82412574999762,
+      "peak_ram_mb": 279.0,
+      "max_res": 5.561107130347409e-13,
+      "max_res_lcp": 3.327338404801594e-13,
+      "status": "CONVERGED",
+      "error_msg": ""
+    },
+    {
+      "coord_id": "C-1",
+      "theta_deg": 85.0,
+      "d_nm": 300.0,
+      "N_m": 1,
+      "runtime_s": 3.082382917000359,
+      "peak_ram_mb": 123.109375,
+      "max_res": 2.1249668691325496e-13,
+      "max_res_lcp": 6.084022174945858e-14,
+      "status": "CONVERGED",
+      "error_msg": ""
+    },
+    {
+      "coord_id": "C-2",
+      "theta_deg": 85.0,
+      "d_nm": 300.0,
+      "N_m": 2,
+      "runtime_s": 84.02048908300276,
+      "peak_ram_mb": 278.953125,
+      "max_res": 6.671330154972566e-12,
+      "max_res_lcp": 5.129674462978073e-12,
+      "status": "CONVERGED",
+      "error_msg": ""
+    }
+  ]
+}
